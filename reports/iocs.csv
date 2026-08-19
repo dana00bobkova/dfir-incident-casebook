@@ -1,0 +1,7 @@
+Type,Value,Description,Source,Confidence
+filename,dfir-marker.txt,Benign marker file from modeled encoded PowerShell activity,Synthetic reconstruction,Training
+scheduled_task,DFIR-Lab-Persistence-Test,Scheduled task name from modeled persistence activity,Synthetic reconstruction,Training
+process,powershell.exe,PowerShell process used in encoded-command detection logic,Synthetic reconstruction,Training
+process,schtasks.exe,Scheduled task creation utility used in detection logic,Synthetic reconstruction,Training
+command_line_indicator,-EncodedCommand,PowerShell encoded command argument,Synthetic reconstruction,Training
+command_line_indicator,ExecutionPolicy Bypass,PowerShell execution policy bypass argument,Synthetic reconstruction,Training

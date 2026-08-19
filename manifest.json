@@ -1,0 +1,81 @@
+{
+  "case_id": "DFIR-001",
+  "prepared_date": "August 18, 2026",
+  "disclosure": "Captured setup screenshots are from the provided draft. Later investigation artifacts are synthetic training reconstructions and should not be presented as raw forensic evidence.",
+  "captured_setup_screenshots": [
+    {
+      "path": "screenshots/captured/01-captured-vm-configuration.png",
+      "caption": "Captured setup evidence: VirtualBox VM configuration and resource allocation for the Windows lab VM.",
+      "status": "captured_setup_evidence"
+    },
+    {
+      "path": "screenshots/captured/02-captured-python-or-tool-setup-1.png",
+      "caption": "Captured setup evidence: Python or lab tool setup step from the VM preparation sequence.",
+      "status": "captured_setup_evidence"
+    },
+    {
+      "path": "screenshots/captured/03-captured-python-or-tool-setup-2.png",
+      "caption": "Captured setup evidence: lab tool installation/configuration step from the VM preparation sequence.",
+      "status": "captured_setup_evidence"
+    },
+    {
+      "path": "screenshots/captured/04-captured-python-or-tool-setup-3.png",
+      "caption": "Captured setup evidence: lab tool installation/configuration step from the VM preparation sequence.",
+      "status": "captured_setup_evidence"
+    },
+    {
+      "path": "screenshots/captured/05-captured-python-or-tool-setup-4.png",
+      "caption": "Captured setup evidence: lab tool installation/configuration step from the VM preparation sequence.",
+      "status": "captured_setup_evidence"
+    },
+    {
+      "path": "screenshots/captured/06-captured-python-or-tool-setup-5.png",
+      "caption": "Captured setup evidence: lab tool installation/configuration step from the VM preparation sequence.",
+      "status": "captured_setup_evidence"
+    },
+    {
+      "path": "screenshots/captured/07-captured-lab-notes.png",
+      "caption": "Captured setup evidence: lab note record documenting installed tools and remaining setup notes.",
+      "status": "captured_setup_evidence"
+    },
+    {
+      "path": "screenshots/captured/08-captured-powershell-logging-prep.png",
+      "caption": "Captured setup evidence: PowerShell logging preparation commands from the draft.",
+      "status": "captured_setup_evidence"
+    }
+  ],
+  "synthetic_training_screenshots": [
+    {
+      "path": "screenshots/synthetic/synthetic-security-4688-encoded-powershell.png",
+      "caption": "Security Event Review: Representative process creation correlation for encoded PowerShell.",
+      "status": "synthetic_reconstruction"
+    },
+    {
+      "path": "screenshots/synthetic/synthetic-powershell-4104-scriptblock.png",
+      "caption": "PowerShell Operational Review: Representative script block record for the benign marker activity.",
+      "status": "synthetic_reconstruction"
+    },
+    {
+      "path": "screenshots/synthetic/synthetic-taskscheduler-task-created.png",
+      "caption": "Task Scheduler Review: Representative persistence-style task creation evidence.",
+      "status": "synthetic_reconstruction"
+    },
+    {
+      "path": "screenshots/synthetic/synthetic-volatility-process-review.png",
+      "caption": "Volatility 3 Review: Representative memory analysis result for a short-lived lab activity.",
+      "status": "synthetic_reconstruction"
+    },
+    {
+      "path": "screenshots/synthetic/synthetic-autopsy-keyword-results.png",
+      "caption": "Autopsy Artifact Review: Representative keyword search findings from selected disk artifacts.",
+      "status": "synthetic_reconstruction"
+    },
+    {
+      "path": "screenshots/synthetic/synthetic-timeline-preview.png",
+      "caption": "Timeline Preview: Representative final timeline rows sorted by time.",
+      "status": "synthetic_reconstruction"
+    }
+  ],
+  "raw_evidence_included": false,
+  "raw_evidence_note": "Raw logs, memory images, and private host artifacts are intentionally omitted."
+}
